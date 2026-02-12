@@ -1,0 +1,27 @@
+
+html, body {
+    background-color: pink !important;
+    min-height: 100vh;
+    margin: 0;
+    color: white;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card {
+    background-color: white !important;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+.text-muted {
+    color: #2b2b2b !important;
+    opacity: 1;
+}
+
